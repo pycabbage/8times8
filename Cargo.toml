@@ -15,7 +15,7 @@ cpal = { version = "0.18.2", default-features = false }
 fontdb = "0.24.0"
 num-bigint = "0.5.1"
 png = { version = "0.18", default-features = false }
-pollster = { version = "0.4" }
+pollster = { version = "1.0" }
 serde_json = "1"
 wgpu = { version = "30.0.2", default-features = false, features = ["std", "dx12", "vulkan", "wgsl"] }
 winit = { version = "0.30.13", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen", "wayland-csd-adwaita"] }
