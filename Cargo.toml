@@ -22,4 +22,4 @@ winit = { version = "0.30.13", default-features = false, features = ["rwh_06", "
 
 [target."cfg(windows)".dependencies]
 softbuffer = { version = "0.4.8", default-features = false }
-windows-sys = { version = "0.61.2", default-features = false, features = ["Win32_System_LibraryLoader", "Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "0.101.0", default-features = false, features = ["Win32_System_LibraryLoader", "Win32_UI_WindowsAndMessaging"] }
